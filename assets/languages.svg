@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img" aria-label="Linguagens mais usadas nos meus repositórios">
+<title>Linguagens mais usadas nos meus repositórios</title>
+<desc>Linguagens mais usadas nos meus repositórios</desc>
+<defs><clipPath id="bar"><rect x="24" y="52" width="792" height="12" rx="6"/></clipPath></defs>
+
+<rect x="0.75" y="0.75" width="838.5" height="170.5" rx="14" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<text x="24" y="33" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="700" fill="#7aa2f7">Linguagens nos meus repositórios</text>
+<g clip-path="url(#bar)">
+<rect x="24.00" y="52" width="326.70" height="12" fill="#3572A5"/>
+<rect x="350.70" y="52" width="196.33" height="12" fill="#3178c6"/>
+<rect x="547.03" y="52" width="156.33" height="12" fill="#f1e05a"/>
+<rect x="703.36" y="52" width="72.09" height="12" fill="#e34c26"/>
+<rect x="775.46" y="52" width="34.52" height="12" fill="#8957e5"/>
+<rect x="809.98" y="52" width="6.02" height="12" fill="#89e051"/>
+</g>
+<circle cx="30" cy="92" r="5.5" fill="#3572A5"/>
+<text x="44" y="96" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">Python <tspan fill="#8089b3" font-weight="400">41.2%</tspan></text>
+<circle cx="292" cy="92" r="5.5" fill="#3178c6"/>
+<text x="306" y="96" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">TypeScript <tspan fill="#8089b3" font-weight="400">24.8%</tspan></text>
+<circle cx="554" cy="92" r="5.5" fill="#f1e05a"/>
+<text x="568" y="96" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">JavaScript <tspan fill="#8089b3" font-weight="400">19.7%</tspan></text>
+<circle cx="30" cy="118" r="5.5" fill="#e34c26"/>
+<text x="44" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">HTML <tspan fill="#8089b3" font-weight="400">9.1%</tspan></text>
+<circle cx="292" cy="118" r="5.5" fill="#8957e5"/>
+<text x="306" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">CSS <tspan fill="#8089b3" font-weight="400">4.4%</tspan></text>
+<circle cx="554" cy="118" r="5.5" fill="#89e051"/>
+<text x="568" y="122" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" fill="#c0caf5">Shell &amp; outros <tspan fill="#8089b3" font-weight="400">0.8%</tspan></text>
+<text x="24" y="158" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#565f89">bytes de código em 34 repositórios · SQL vive no BigQuery, fora dos repos · 09/12/2026</text>
+</svg>

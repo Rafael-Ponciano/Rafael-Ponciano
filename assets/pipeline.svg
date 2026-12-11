@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="154" viewBox="0 0 840 154" role="img" aria-label="Fluxo dos dados: fontes, ETL em Python, camadas Bronze, Silver e Gold no BigQuery e consumo no Looker Studio">
+<title>Fluxo dos dados: fontes, ETL em Python, camadas Bronze, Silver e Gold no BigQuery e consumo no Looker Studio</title>
+<desc>Fluxo dos dados: fontes, ETL em Python, camadas Bronze, Silver e Gold no BigQuery e consumo no Looker Studio</desc>
+<defs><linearGradient id="pg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity=".20"/><stop offset=".6" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient><linearGradient id="pg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ece6a" stop-opacity=".20"/><stop offset=".6" stop-color="#9ece6a" stop-opacity="0"/></linearGradient><linearGradient id="pg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cd7f32" stop-opacity=".20"/><stop offset=".6" stop-color="#cd7f32" stop-opacity="0"/></linearGradient><linearGradient id="pg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0c5ce" stop-opacity=".20"/><stop offset=".6" stop-color="#c0c5ce" stop-opacity="0"/></linearGradient><linearGradient id="pg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0af68" stop-opacity=".20"/><stop offset=".6" stop-color="#e0af68" stop-opacity="0"/></linearGradient><linearGradient id="pg5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bb9af7" stop-opacity=".20"/><stop offset=".6" stop-color="#bb9af7" stop-opacity="0"/></linearGradient></defs>
+
+<rect x="0.75" y="0.75" width="838.5" height="152.5" rx="14" fill="#16161e" stroke="#24283b" stroke-width="1.5"/>
+<text x="20" y="24" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="10.5" letter-spacing="2.2" fill="#565f89">FLUXO DOS DADOS</text>
+<rect x="20.0" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="20.0" y="38" width="112" height="96" rx="12" fill="url(#pg0)"/>
+<rect x="20.7" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#7aa2f7" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="76.0" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#7aa2f7">FONTES</text>
+<text x="76.0" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Sistemas</text>
+<text x="76.0" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">ERPs e gateways</text>
+<text x="76.0" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">APIs, planilhas</text>
+<line x1="137.0" y1="86.0" x2="148.6" y2="86.0" stroke="#3b4261" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/></line><polygon points="148.6,81.5 155.6,86.0 148.6,90.5" fill="#7aa2f7"/><circle r="3" fill="#7aa2f7"><animateMotion path="M137.0 86.0 L148.6 86.0" dur="2s" begin="-0.00s" repeatCount="indefinite"/></circle>
+<rect x="157.6" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="157.6" y="38" width="112" height="96" rx="12" fill="url(#pg1)"/>
+<rect x="158.3" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#9ece6a" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="213.6" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#9ece6a">ETL</text>
+<text x="213.6" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Python</text>
+<text x="213.6" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">Pandas, Requests</text>
+<text x="213.6" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">rotinas agendadas</text>
+<line x1="274.6" y1="86.0" x2="286.2" y2="86.0" stroke="#3b4261" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/></line><polygon points="286.2,81.5 293.2,86.0 286.2,90.5" fill="#9ece6a"/><circle r="3" fill="#9ece6a"><animateMotion path="M274.6 86.0 L286.2 86.0" dur="2s" begin="-0.35s" repeatCount="indefinite"/></circle>
+<rect x="295.2" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="295.2" y="38" width="112" height="96" rx="12" fill="url(#pg2)"/>
+<rect x="295.9" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#cd7f32" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="351.2" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#cd7f32">CAMADA 1</text>
+<text x="351.2" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Bronze</text>
+<text x="351.2" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">dado bruto</text>
+<text x="351.2" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">como veio</text>
+<line x1="412.2" y1="86.0" x2="423.8" y2="86.0" stroke="#3b4261" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/></line><polygon points="423.8,81.5 430.8,86.0 423.8,90.5" fill="#cd7f32"/><circle r="3" fill="#cd7f32"><animateMotion path="M412.2 86.0 L423.8 86.0" dur="2s" begin="-0.70s" repeatCount="indefinite"/></circle>
+<rect x="432.8" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="432.8" y="38" width="112" height="96" rx="12" fill="url(#pg3)"/>
+<rect x="433.5" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#c0c5ce" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="488.8" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#c0c5ce">CAMADA 2</text>
+<text x="488.8" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Silver</text>
+<text x="488.8" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">dado limpo</text>
+<text x="488.8" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">padronizado</text>
+<line x1="549.8" y1="86.0" x2="561.4" y2="86.0" stroke="#3b4261" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/></line><polygon points="561.4,81.5 568.4,86.0 561.4,90.5" fill="#c0c5ce"/><circle r="3" fill="#c0c5ce"><animateMotion path="M549.8 86.0 L561.4 86.0" dur="2s" begin="-1.05s" repeatCount="indefinite"/></circle>
+<rect x="570.4" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="570.4" y="38" width="112" height="96" rx="12" fill="url(#pg4)"/>
+<rect x="571.1" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#e0af68" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="626.4" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#e0af68">CAMADA 3</text>
+<text x="626.4" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Gold</text>
+<text x="626.4" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">fatos e views</text>
+<text x="626.4" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">prontos p/ BI</text>
+<line x1="687.4" y1="86.0" x2="699.0" y2="86.0" stroke="#3b4261" stroke-width="2" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="1s" repeatCount="indefinite"/></line><polygon points="699.0,81.5 706.0,86.0 699.0,90.5" fill="#e0af68"/><circle r="3" fill="#e0af68"><animateMotion path="M687.4 86.0 L699.0 86.0" dur="2s" begin="-1.40s" repeatCount="indefinite"/></circle>
+<rect x="708.0" y="38" width="112" height="96" rx="12" fill="#1a1b26"/>
+<rect x="708.0" y="38" width="112" height="96" rx="12" fill="url(#pg5)"/>
+<rect x="708.7" y="38.7" width="110.6" height="94.6" rx="11.5" fill="none" stroke="#bb9af7" stroke-opacity=".55" stroke-width="1.4"/>
+<text x="764.0" y="63" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" letter-spacing="1.5" fill="#bb9af7">CONSUMO</text>
+<text x="764.0" y="86" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Looker Studio</text>
+<text x="764.0" y="106" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">dashboards, KPIs</text>
+<text x="764.0" y="121" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="11.2" fill="#8089b3">alertas</text>
+</svg>

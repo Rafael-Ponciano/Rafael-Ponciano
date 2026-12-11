@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="No que eu trabalho: BI e dashboards, modelagem de dados, analytics de logística, engenharia e automação">
+<title>No que eu trabalho: BI e dashboards, modelagem de dados, analytics de logística, engenharia e automação</title>
+<desc>No que eu trabalho: BI e dashboards, modelagem de dados, analytics de logística, engenharia e automação</desc>
+<defs><linearGradient id="fg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0.17"/><stop offset=".6" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient><linearGradient id="fg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0af68" stop-opacity="0.17"/><stop offset=".6" stop-color="#e0af68" stop-opacity="0"/></linearGradient><linearGradient id="fg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#73daca" stop-opacity="0.17"/><stop offset=".6" stop-color="#73daca" stop-opacity="0"/></linearGradient><linearGradient id="fg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ece6a" stop-opacity="0.17"/><stop offset=".6" stop-color="#9ece6a" stop-opacity="0"/></linearGradient></defs>
+
+<rect x="0.75" y="0.75" width="406.5" height="82.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="406.50" height="82.50" rx="11.25" fill="url(#fg0)"/>
+<circle cx="46.0" cy="42.0" r="23" fill="#7aa2f7" fill-opacity=".10" stroke="#7aa2f7" stroke-opacity=".55"/>
+<rect x="36.0" y="42.0" width="5.5" height="9" rx="1.5" fill="#7aa2f7"/><rect x="43.3" y="34.0" width="5.5" height="17" rx="1.5" fill="#7aa2f7"/><rect x="50.6" y="39.0" width="5.5" height="12" rx="1.5" fill="#7aa2f7"/>
+<text x="86.0" y="34" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">BI &amp; Dashboards</text>
+<text x="86.0" y="54" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Painéis executivos no Looker Studio com KPIs</text>
+<text x="86.0" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">operacionais, comerciais e financeiros.</text>
+<rect x="432.75" y="0.75" width="406.5" height="82.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="432.75" y="0.75" width="406.50" height="82.50" rx="11.25" fill="url(#fg1)"/>
+<circle cx="478.0" cy="42.0" r="23" fill="#e0af68" fill-opacity=".10" stroke="#e0af68" stroke-opacity=".55"/>
+<polygon points="478.0,33.0 489.0,38.0 478.0,43.0 467.0,38.0" fill="#e0af68" fill-opacity="0.32" stroke="#e0af68" stroke-width="1.4" stroke-opacity="0.9"/><polygon points="478.0,40.0 489.0,45.0 478.0,50.0 467.0,45.0" fill="#e0af68" fill-opacity="0.19" stroke="#e0af68" stroke-width="1.4" stroke-opacity="0.55"/><polygon points="478.0,47.0 489.0,52.0 478.0,57.0 467.0,52.0" fill="#e0af68" fill-opacity="0.10" stroke="#e0af68" stroke-width="1.4" stroke-opacity="0.3"/>
+<text x="518.0" y="34" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Modelagem de dados</text>
+<text x="518.0" y="54" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Arquitetura medalhão no BigQuery, com fatos</text>
+<text x="518.0" y="70" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">e views otimizadas para BI.</text>
+<rect x="0.75" y="100.75" width="406.5" height="82.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="0.75" y="100.75" width="406.50" height="82.50" rx="11.25" fill="url(#fg2)"/>
+<circle cx="46.0" cy="142.0" r="23" fill="#73daca" fill-opacity=".10" stroke="#73daca" stroke-opacity=".55"/>
+<path d="M36.0 150.0 C36.0 138.0 56.0 146.0 56.0 134.0" fill="none" stroke="#73daca" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="36.0" cy="150.0" r="3.2" fill="#73daca"/><circle cx="56.0" cy="134.0" r="3.2" fill="none" stroke="#73daca" stroke-width="1.8"/>
+<text x="86.0" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Analytics de logística</text>
+<text x="86.0" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Otimização de frete, rotas de coleta e</text>
+<text x="86.0" y="170" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">análise da operação do CD.</text>
+<rect x="432.75" y="100.75" width="406.5" height="82.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="432.75" y="100.75" width="406.50" height="82.50" rx="11.25" fill="url(#fg3)"/>
+<circle cx="478.0" cy="142.0" r="23" fill="#9ece6a" fill-opacity=".10" stroke="#9ece6a" stroke-opacity=".55"/>
+<text x="478.0" y="147.5" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#9ece6a">&lt;/&gt;</text>
+<text x="518.0" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Engenharia &amp; automação</text>
+<text x="518.0" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">ETL em Python, integrações com APIs e ERPs,</text>
+<text x="518.0" y="170" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Google Sheets e rotinas agendadas.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="116" viewBox="0 0 840 116" role="img" aria-label="Números do GitHub: repositórios, atividade recente e linguagens">
+<title>Números do GitHub: repositórios, atividade recente e linguagens</title>
+<desc>Números do GitHub: repositórios, atividade recente e linguagens</desc>
+<defs><linearGradient id="sg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0.17"/><stop offset=".6" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient><linearGradient id="sg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ece6a" stop-opacity="0.17"/><stop offset=".6" stop-color="#9ece6a" stop-opacity="0"/></linearGradient><linearGradient id="sg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bb9af7" stop-opacity="0.17"/><stop offset=".6" stop-color="#bb9af7" stop-opacity="0"/></linearGradient><linearGradient id="sg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0af68" stop-opacity="0.17"/><stop offset=".6" stop-color="#e0af68" stop-opacity="0"/></linearGradient></defs>
+
+<rect x="0.75" y="0.75" width="190.5" height="84.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="0.75" y="0.75" width="190.50" height="84.50" rx="11.25" fill="url(#sg0)"/>
+<text x="20.0" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#7aa2f7">38</text>
+<text x="20.0" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">repositórios no GitHub</text>
+<rect x="216.75" y="0.75" width="190.5" height="84.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="216.75" y="0.75" width="190.50" height="84.50" rx="11.25" fill="url(#sg1)"/>
+<text x="236.0" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#9ece6a">22</text>
+<text x="236.0" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">ativos em 30 dias</text>
+<rect x="432.75" y="0.75" width="190.5" height="84.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="432.75" y="0.75" width="190.50" height="84.50" rx="11.25" fill="url(#sg2)"/>
+<text x="452.0" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#bb9af7">9</text>
+<text x="452.0" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">linguagens nos repos</text>
+<rect x="648.75" y="0.75" width="190.5" height="84.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
+<rect x="648.75" y="0.75" width="190.50" height="84.50" rx="11.25" fill="url(#sg3)"/>
+<text x="668.0" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="800" fill="#e0af68">3</text>
+<text x="668.0" y="73" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">camadas no lakehouse</text>
+<text x="840" y="108" text-anchor="end" font-family="'Fira Code', 'JetBrains Mono', Consolas, 'DejaVu Sans Mono', monospace" font-size="9.5" fill="#565f89">dados da API do GitHub · 09/12/2026</text>
+</svg>
