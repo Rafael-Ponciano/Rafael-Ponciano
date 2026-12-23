@@ -265,7 +265,7 @@ def focus():
     items = [
         ("bars", C["blue"], "BI & Dashboards", ["Painéis executivos no Looker Studio com KPIs", "operacionais, comerciais e financeiros."]),
         ("layers", C["yellow"], "Modelagem de dados", ["Arquitetura medalhão no BigQuery, com fatos", "e views otimizadas para BI."]),
-        ("route", C["teal"], "Analytics de logística", ["Otimização de frete, rotas de coleta e", "análise da operação do CD."]),
+        ("route", C["teal"], "Analytics de logística", ["Rotas de coleta, prazos de entrega e", "análise da operação do CD."]),
         ("code", C["green"], "Engenharia & automação", ["ETL em Python, integrações com APIs e ERPs,", "Google Sheets e rotinas agendadas."]),
     ]
     cw, ch, g = (W - 24) / 2, 84, 16
@@ -291,7 +291,6 @@ def projects():
     cols = [
         ("No Peça.aí", C["blue"], [
             ("Data Lakehouse no BigQuery", ["Pipelines migrados para Bronze → Silver → Gold,", "alimentando os dashboards corporativos."]),
-            ("Otimizador de fretes", ["Agrupa pedidos próximos para reduzir custo", "logístico no e-commerce."]),
             ("Roteirizador de coletas", ["Motor de otimização (VRP, Google OR-Tools)", "para consolidar paradas."]),
             ("App de recebimento do CD", ["Conferência por leitor óptico, com controle", "de concorrência e expedição rápida."]),
         ]),
@@ -314,7 +313,7 @@ def projects():
         out.append(f'<circle cx="{x + 28}" cy="30" r="5" fill="{col}"/>')
         out.append(f'<text x="{x + 42}" y="35" font-family="{FONT}" font-size="15.5" font-weight="700" fill="{col}">{esc(title)}</text>')
         for k, (name, lines) in enumerate(items):
-            y = top + k * row_h
+            y = top + k * (4 * row_h / len(items))
             out.append(f'<line x1="{x + 20}" y1="{y - 4}" x2="{x + cw - 20}" y2="{y - 4}" stroke="{C["bg2"]}" stroke-width="1"/>')
             out.append(f'<rect x="{x + 20}" y="{y + 9}" width="6" height="6" rx="1.5" fill="{col}" fill-opacity=".8"/>')
             out.append(f'<text x="{x + 36}" y="{y + 16}" font-family="{FONT}" font-size="13.5" font-weight="700" fill="{C["fg"]}">{esc(name)}</text>')

@@ -24,7 +24,7 @@ Analista de Dados & BI no **[Peça.aí](https://pecaai.com.br)**, plataforma de 
 
 ## 🚀 Projetos em destaque
 
-<img src="./assets/projects.svg" alt="Projetos no Peça.aí: data lakehouse no BigQuery, otimizador de fretes, roteirizador de coletas e app de recebimento do CD. Iniciativas pessoais: Central ETL, Caça-Leads, BarberFlow Ultra e Wall Street AI" width="100%"/>
+<img src="./assets/projects.svg" alt="Projetos no Peça.aí: data lakehouse no BigQuery, roteirizador de coletas e app de recebimento do CD. Iniciativas pessoais: Central ETL, Caça-Leads, BarberFlow Ultra e Wall Street AI" width="100%"/>
 
 ---
 

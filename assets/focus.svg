@@ -22,7 +22,7 @@
 <circle cx="46.0" cy="142.0" r="23" fill="#73daca" fill-opacity=".10" stroke="#73daca" stroke-opacity=".55"/>
 <path d="M36.0 150.0 C36.0 138.0 56.0 146.0 56.0 134.0" fill="none" stroke="#73daca" stroke-width="1.6" stroke-dasharray="3 3"/><circle cx="36.0" cy="150.0" r="3.2" fill="#73daca"/><circle cx="56.0" cy="134.0" r="3.2" fill="none" stroke="#73daca" stroke-width="1.8"/>
 <text x="86.0" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#c0caf5">Analytics de logística</text>
-<text x="86.0" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Otimização de frete, rotas de coleta e</text>
+<text x="86.0" y="154" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">Rotas de coleta, prazos de entrega e</text>
 <text x="86.0" y="170" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8089b3">análise da operação do CD.</text>
 <rect x="432.75" y="100.75" width="406.5" height="82.5" rx="12" fill="#1a1b26" stroke="#24283b" stroke-width="1.5"/>
 <rect x="432.75" y="100.75" width="406.50" height="82.50" rx="11.25" fill="url(#fg3)"/>
